@@ -5,11 +5,11 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;AI+Automation+Engineer;SaaS+Product+Builder;Enterprise+Web+Developer;Android+Developer" alt="Roles: Full Stack Developer, AI Automation Engineer, SaaS Product Builder, Enterprise Web Developer, Android Developer" />
 
 <p align="center">
-  <b>Full Stack Developer &bull; AI Automation Engineer &bull; SaaS Builder &bull; Enterprise Web Developer</b>
+  <b>Full-Stack Software Developer | AI Automation Engineer | SaaS Solutions Architect | Enterprise Application Developer</b>
 </p>
 
 <p align="center">
-  <i>Building production-ready web platforms, AI-powered applications, and enterprise systems that solve real-world business problems.</i>
+  <i>Specializing in scalable, secure, and production-ready web platforms, AI-driven automation, and enterprise-grade software solutions that address complex business challenges and drive digital transformation.</i>
 </p>
 
 <p align="center">
