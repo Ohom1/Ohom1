@@ -28,7 +28,7 @@
 
 - **Full-Stack Engineering:** Specializing in building scalable, production-grade web applications and SaaS platforms with Next.js, React, Node.js, and TypeScript.
 - **End-to-End Delivery:** Experienced across the complete software development lifecycle — from frontend architecture and RESTful APIs to database modeling, security, and cloud deployment.
-- **Enterprise & AI Solutions:** Hands-on expertise engineering B2B enterprise portals, business process automation systems, and Google Gemini AI integrations.
+- **Enterprise & AI Solutions:** Hands-on experience building B2B portals, automating business processes, and integrating Google Gemini AI.
 - **Mobile Development:** Skilled in developing native Android applications using Java, MVVM architecture, background services, and hardware/sensor APIs.
 
 ---
